@@ -25,7 +25,7 @@ We believe security should not be a privilege of the few, and open source is the
 | Project | What it does | License |
 |---|---|---|
 | [**mxcwpp**](https://github.com/matrixplusio/mxcwpp) | Host and container security platform: baselines, asset inventory, vulnerability scanning, malware detection, file integrity monitoring, runtime detection, threat intelligence and alert response, in one console for security operations. | ![AGPL-3.0](https://img.shields.io/badge/AGPL--3.0-blue?style=flat-square) |
-| [**mxwaf**](https://github.com/matrixplusio/mxwaf) | High-performance WAF gateway. Ingress routing and web application firewall on the same data path, for Kubernetes and traditional environments. | ![Apache-2.0](https://img.shields.io/badge/Apache--2.0-green?style=flat-square) |
+| [**mxwaf**](https://github.com/matrixplusio/mxwaf) | High-performance WAF gateway. Ingress routing and web application firewall on the same data path, for Kubernetes and traditional environments. | ![AGPL-3.0](https://img.shields.io/badge/AGPL--3.0-blue?style=flat-square) |
 
 ### 🔐 Identity & Access
 

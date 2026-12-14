@@ -25,7 +25,7 @@
 | 项目 | 做什么 | 协议 |
 |---|---|---|
 | [**mxcwpp**](https://github.com/matrixplusio/mxcwpp) | 主机与容器安全管理平台：安全基线、资产管理、漏洞扫描、病毒查杀、文件完整性监控、运行时检测、威胁情报与告警响应，为安全运营提供统一管控视图。 | ![AGPL-3.0](https://img.shields.io/badge/AGPL--3.0-blue?style=flat-square) |
-| [**mxwaf**](https://github.com/matrixplusio/mxwaf) | 高性能 WAF 网关。入口路由与 Web 应用防火墙在同一条数据路径上，同时适用于 Kubernetes 和传统环境。 | ![Apache-2.0](https://img.shields.io/badge/Apache--2.0-green?style=flat-square) |
+| [**mxwaf**](https://github.com/matrixplusio/mxwaf) | 高性能 WAF 网关。入口路由与 Web 应用防火墙在同一条数据路径上，同时适用于 Kubernetes 和传统环境。 | ![AGPL-3.0](https://img.shields.io/badge/AGPL--3.0-blue?style=flat-square) |
 
 ### 🔐 身份与访问
 
